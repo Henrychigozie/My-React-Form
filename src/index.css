@@ -1,0 +1,77 @@
+/* Wrapper styling */
+.formWrapper {
+  width: 350px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  transition: 0.3s ease;
+}
+
+.formWrapper:hover {
+  transform: translateY(-3px);
+}
+
+/* Title */
+.formWrapper h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Input fields */
+.formWrapper input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.25s;
+  font-size: 15px;
+}
+
+.formWrapper input:focus {
+  border-color: dodgerblue;
+  box-shadow: 0 0 5px rgba(30, 144, 255, 0.3);
+}
+
+/* Submit button */
+.formWrapper button {
+  width: 100%;
+  padding: 12px;
+  background: dodgerblue;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.25s;
+}
+
+.formWrapper button:hover {
+  background: #1a75ff;
+}
+
+/* Text below form */
+.formWrapper p {
+  text-align: center;
+  margin-top: 15px;
+  color: #444;
+  font-size: 14px;
+}
+
+/* Toggle link (Login/Sign Up) */
+.formWrapper p span {
+  font-weight: 600;
+  padding-left: 5px;
+}
+
+.formWrapper p span:hover {
+  text-decoration: underline;
+}
